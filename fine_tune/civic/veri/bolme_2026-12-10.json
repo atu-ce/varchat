@@ -1,0 +1,2035 @@
+{
+ "surum": "2026-12-10",
+ "tohum": 42,
+ "ornek": {
+  "train": 1427,
+  "test": 182,
+  "val": 180
+ },
+ "toplam_ornek": 1789,
+ "varyant": {
+  "train": 1261,
+  "test": 167,
+  "val": 136
+ },
+ "gen_grubu": {
+  "train": 177,
+  "test": 88,
+  "val": 39
+ },
+ "test_105_gen_kesisimi": [],
+ "bolmeler_arasi_gen_kesisimi": [],
+ "en_buyuk_gruplar": [
+  [
+   129,
+   "ABL1",
+   "train"
+  ],
+  [
+   12,
+   "AGAP3",
+   "train"
+  ],
+  [
+   5,
+   "GCC2",
+   "test"
+  ],
+  [
+   3,
+   "SS18",
+   "test"
+  ],
+  [
+   3,
+   "FOXO1",
+   "test"
+  ]
+ ],
+ "gruplar": {
+  "ABCB1": {
+   "bolme": "train",
+   "genler": [
+    "ABCB1"
+   ]
+  },
+  "ABCC10": {
+   "bolme": "train",
+   "genler": [
+    "ABCC10"
+   ]
+  },
+  "ABCC3": {
+   "bolme": "test",
+   "genler": [
+    "ABCC3"
+   ]
+  },
+  "ABCG2": {
+   "bolme": "test",
+   "genler": [
+    "ABCG2"
+   ]
+  },
+  "ABL1": {
+   "bolme": "train",
+   "genler": [
+    "ABL1",
+    "ABL2",
+    "ACOT11",
+    "ADAD2-AS1",
+    "AFAP1",
+    "AHCYL1",
+    "ALK",
+    "ASPSCR1",
+    "ATF1",
+    "ATF7IP",
+    "ATP1B1",
+    "AUTS2",
+    "BAIAP2L1",
+    "BCR",
+    "BEND2",
+    "BICC1",
+    "BRD4",
+    "CAD",
+    "CCDC6",
+    "CENPC",
+    "CHD7",
+    "CIC",
+    "CLTC",
+    "CNTRL",
+    "CRABP2",
+    "CRLF2",
+    "DCTN1",
+    "DDIT3",
+    "DDR2",
+    "DEK",
+    "DUX4",
+    "EBF1",
+    "EGFR",
+    "EML1",
+    "EML4",
+    "EPOR",
+    "ERG",
+    "ETV6",
+    "EWSR1",
+    "FGFR1",
+    "FGFR1OP2",
+    "FGFR2",
+    "FGFR3",
+    "FIP1L1",
+    "FLI1",
+    "FOS",
+    "FOXP1",
+    "FUS",
+    "GON4L",
+    "HEY1",
+    "IGH",
+    "IL3",
+    "JAK2",
+    "KANK1",
+    "KIF5B",
+    "KMT2A",
+    "LMNA",
+    "LSM14A",
+    "MAML2",
+    "MAMLD1",
+    "MITF",
+    "MN1",
+    "MYB",
+    "NCOA1",
+    "NCOA2",
+    "NFATC2",
+    "NPM1",
+    "NRG1",
+    "NTRK1",
+    "NTRK2",
+    "NTRK3",
+    "NUP153",
+    "NUP214",
+    "NUTM1",
+    "OFD1",
+    "OGA",
+    "P2RY8",
+    "PATZ1",
+    "PAX5",
+    "PCM1",
+    "PDE4DIP",
+    "PDGFRA",
+    "PDGFRB",
+    "PPFIBP1",
+    "PURB",
+    "QKI",
+    "RAD51",
+    "RALGPS2",
+    "RANBP2",
+    "RCSD1",
+    "RELA",
+    "RET",
+    "RFX3",
+    "RUNX1",
+    "RUNX1T1",
+    "SCP2",
+    "SDC4",
+    "SIRAL1",
+    "SMU1",
+    "SNX2",
+    "SNX29",
+    "SQSTM1",
+    "SSBP2",
+    "STRN",
+    "STRN3",
+    "TACC1",
+    "TACC3",
+    "TERF2",
+    "TFCP2",
+    "TFE3",
+    "TFEB",
+    "TMPRSS2",
+    "TPM3",
+    "TPR",
+    "TRIM63",
+    "UFD1",
+    "USP25",
+    "USP42",
+    "V",
+    "VCL",
+    "VGLL2",
+    "VPS18",
+    "WT1",
+    "YAP1",
+    "ZFTA",
+    "ZMIZ1",
+    "ZMYM2",
+    "ZNF274",
+    "ZNF430"
+   ]
+  },
+  "ACTA1": {
+   "bolme": "test",
+   "genler": [
+    "ACTA1"
+   ]
+  },
+  "ACTB": {
+   "bolme": "test",
+   "genler": [
+    "ACTB",
+    "GLI1"
+   ]
+  },
+  "ACVR1": {
+   "bolme": "train",
+   "genler": [
+    "ACVR1"
+   ]
+  },
+  "AGAP3": {
+   "bolme": "train",
+   "genler": [
+    "AGAP3",
+    "AGK",
+    "AKAP9",
+    "BRAF",
+    "CUL1",
+    "CUX1",
+    "KIAA1549",
+    "MACF1",
+    "NRF1",
+    "PAPSS1",
+    "TRIM24",
+    "ZKSCAN1"
+   ]
+  },
+  "AGR2": {
+   "bolme": "train",
+   "genler": [
+    "AGR2"
+   ]
+  },
+  "AKT1": {
+   "bolme": "train",
+   "genler": [
+    "AKT1"
+   ]
+  },
+  "AKT2": {
+   "bolme": "train",
+   "genler": [
+    "AKT2"
+   ]
+  },
+  "AKT3": {
+   "bolme": "test",
+   "genler": [
+    "AKT3"
+   ]
+  },
+  "ALCAM": {
+   "bolme": "test",
+   "genler": [
+    "ALCAM"
+   ]
+  },
+  "ALDH1A2": {
+   "bolme": "train",
+   "genler": [
+    "ALDH1A2"
+   ]
+  },
+  "APC": {
+   "bolme": "train",
+   "genler": [
+    "APC"
+   ]
+  },
+  "AR": {
+   "bolme": "train",
+   "genler": [
+    "AR"
+   ]
+  },
+  "ARAF": {
+   "bolme": "train",
+   "genler": [
+    "ARAF"
+   ]
+  },
+  "AREG": {
+   "bolme": "train",
+   "genler": [
+    "AREG"
+   ]
+  },
+  "ARID1A": {
+   "bolme": "train",
+   "genler": [
+    "ARID1A"
+   ]
+  },
+  "ASNS": {
+   "bolme": "test",
+   "genler": [
+    "ASNS"
+   ]
+  },
+  "ASS1": {
+   "bolme": "train",
+   "genler": [
+    "ASS1"
+   ]
+  },
+  "ASXL1": {
+   "bolme": "train",
+   "genler": [
+    "ASXL1"
+   ]
+  },
+  "ATM": {
+   "bolme": "train",
+   "genler": [
+    "ATM"
+   ]
+  },
+  "ATR": {
+   "bolme": "train",
+   "genler": [
+    "ATR"
+   ]
+  },
+  "ATRX": {
+   "bolme": "test",
+   "genler": [
+    "ATRX"
+   ]
+  },
+  "AURKA": {
+   "bolme": "train",
+   "genler": [
+    "AURKA"
+   ]
+  },
+  "AXL": {
+   "bolme": "test",
+   "genler": [
+    "AXL"
+   ]
+  },
+  "B2M": {
+   "bolme": "val",
+   "genler": [
+    "B2M"
+   ]
+  },
+  "B4GALT1": {
+   "bolme": "train",
+   "genler": [
+    "B4GALT1"
+   ]
+  },
+  "BAP1": {
+   "bolme": "train",
+   "genler": [
+    "BAP1"
+   ]
+  },
+  "BARD1": {
+   "bolme": "train",
+   "genler": [
+    "BARD1"
+   ]
+  },
+  "BCL2": {
+   "bolme": "val",
+   "genler": [
+    "BCL2"
+   ]
+  },
+  "BCL2L11": {
+   "bolme": "train",
+   "genler": [
+    "BCL2L11"
+   ]
+  },
+  "BCOR": {
+   "bolme": "test",
+   "genler": [
+    "BCOR",
+    "CCNB3"
+   ]
+  },
+  "BIRC3": {
+   "bolme": "val",
+   "genler": [
+    "BIRC3"
+   ]
+  },
+  "BIRC5": {
+   "bolme": "test",
+   "genler": [
+    "BIRC5"
+   ]
+  },
+  "BIRC7": {
+   "bolme": "test",
+   "genler": [
+    "BIRC7"
+   ]
+  },
+  "BTK": {
+   "bolme": "train",
+   "genler": [
+    "BTK"
+   ]
+  },
+  "C19MC": {
+   "bolme": "train",
+   "genler": [
+    "C19MC"
+   ]
+  },
+  "CALR": {
+   "bolme": "train",
+   "genler": [
+    "CALR"
+   ]
+  },
+  "CAMTA1": {
+   "bolme": "train",
+   "genler": [
+    "CAMTA1",
+    "WWTR1"
+   ]
+  },
+  "CASP8": {
+   "bolme": "val",
+   "genler": [
+    "CASP8"
+   ]
+  },
+  "CBFB": {
+   "bolme": "train",
+   "genler": [
+    "CBFB",
+    "MYH11"
+   ]
+  },
+  "CBL": {
+   "bolme": "train",
+   "genler": [
+    "CBL"
+   ]
+  },
+  "CBLB": {
+   "bolme": "train",
+   "genler": [
+    "CBLB"
+   ]
+  },
+  "CBLC": {
+   "bolme": "train",
+   "genler": [
+    "CBLC"
+   ]
+  },
+  "CCND1": {
+   "bolme": "test",
+   "genler": [
+    "CCND1"
+   ]
+  },
+  "CCND2": {
+   "bolme": "train",
+   "genler": [
+    "CCND2"
+   ]
+  },
+  "CCNE1": {
+   "bolme": "train",
+   "genler": [
+    "CCNE1"
+   ]
+  },
+  "CD274": {
+   "bolme": "train",
+   "genler": [
+    "CD274"
+   ]
+  },
+  "CD28": {
+   "bolme": "test",
+   "genler": [
+    "CD28",
+    "CTLA4"
+   ]
+  },
+  "CD44": {
+   "bolme": "train",
+   "genler": [
+    "CD44"
+   ]
+  },
+  "CDH1": {
+   "bolme": "test",
+   "genler": [
+    "CDH1"
+   ]
+  },
+  "CDK12": {
+   "bolme": "test",
+   "genler": [
+    "CDK12"
+   ]
+  },
+  "CDK6": {
+   "bolme": "test",
+   "genler": [
+    "CDK6"
+   ]
+  },
+  "CDKN1A": {
+   "bolme": "test",
+   "genler": [
+    "CDKN1A"
+   ]
+  },
+  "CDKN1B": {
+   "bolme": "train",
+   "genler": [
+    "CDKN1B"
+   ]
+  },
+  "CDKN2A": {
+   "bolme": "train",
+   "genler": [
+    "CDKN2A"
+   ]
+  },
+  "CDKN2B": {
+   "bolme": "train",
+   "genler": [
+    "CDKN2B"
+   ]
+  },
+  "CDX2": {
+   "bolme": "test",
+   "genler": [
+    "CDX2"
+   ]
+  },
+  "CEBPA": {
+   "bolme": "val",
+   "genler": [
+    "CEBPA"
+   ]
+  },
+  "CFLAR": {
+   "bolme": "train",
+   "genler": [
+    "CFLAR"
+   ]
+  },
+  "CHEK1": {
+   "bolme": "train",
+   "genler": [
+    "CHEK1"
+   ]
+  },
+  "CHEK2": {
+   "bolme": "train",
+   "genler": [
+    "CHEK2"
+   ]
+  },
+  "CIP2A": {
+   "bolme": "train",
+   "genler": [
+    "CIP2A"
+   ]
+  },
+  "CK": {
+   "bolme": "train",
+   "genler": [
+    "CK"
+   ]
+  },
+  "COL1A1": {
+   "bolme": "train",
+   "genler": [
+    "COL1A1",
+    "PDGFB"
+   ]
+  },
+  "CSF1R": {
+   "bolme": "train",
+   "genler": [
+    "CSF1R",
+    "TBL1XR1"
+   ]
+  },
+  "CTAG1B": {
+   "bolme": "train",
+   "genler": [
+    "CTAG1B"
+   ]
+  },
+  "CTAG2": {
+   "bolme": "train",
+   "genler": [
+    "CTAG2"
+   ]
+  },
+  "CTCF": {
+   "bolme": "test",
+   "genler": [
+    "CTCF"
+   ]
+  },
+  "CTNNB1": {
+   "bolme": "val",
+   "genler": [
+    "CTNNB1"
+   ]
+  },
+  "CXCR4": {
+   "bolme": "test",
+   "genler": [
+    "CXCR4"
+   ]
+  },
+  "CYP2D6": {
+   "bolme": "train",
+   "genler": [
+    "CYP2D6"
+   ]
+  },
+  "DCC": {
+   "bolme": "train",
+   "genler": [
+    "DCC"
+   ]
+  },
+  "DDX41": {
+   "bolme": "train",
+   "genler": [
+    "DDX41"
+   ]
+  },
+  "DDX43": {
+   "bolme": "train",
+   "genler": [
+    "DDX43"
+   ]
+  },
+  "DEFA1": {
+   "bolme": "test",
+   "genler": [
+    "DEFA1"
+   ]
+  },
+  "DICER1": {
+   "bolme": "test",
+   "genler": [
+    "DICER1"
+   ]
+  },
+  "DKK1": {
+   "bolme": "train",
+   "genler": [
+    "DKK1"
+   ]
+  },
+  "DNAJB1": {
+   "bolme": "val",
+   "genler": [
+    "DNAJB1",
+    "PRKACA"
+   ]
+  },
+  "DNMT1": {
+   "bolme": "train",
+   "genler": [
+    "DNMT1"
+   ]
+  },
+  "DNMT3A": {
+   "bolme": "val",
+   "genler": [
+    "DNMT3A"
+   ]
+  },
+  "DPYD": {
+   "bolme": "train",
+   "genler": [
+    "DPYD"
+   ]
+  },
+  "DUSP6": {
+   "bolme": "val",
+   "genler": [
+    "DUSP6"
+   ]
+  },
+  "ECSCR": {
+   "bolme": "train",
+   "genler": [
+    "ECSCR"
+   ]
+  },
+  "EGF": {
+   "bolme": "test",
+   "genler": [
+    "EGF"
+   ]
+  },
+  "EGFR-AS1": {
+   "bolme": "test",
+   "genler": [
+    "EGFR-AS1"
+   ]
+  },
+  "EIF1AX": {
+   "bolme": "train",
+   "genler": [
+    "EIF1AX"
+   ]
+  },
+  "EIF4EBP1": {
+   "bolme": "train",
+   "genler": [
+    "EIF4EBP1"
+   ]
+  },
+  "EPAS1": {
+   "bolme": "val",
+   "genler": [
+    "EPAS1"
+   ]
+  },
+  "EPCAM": {
+   "bolme": "test",
+   "genler": [
+    "EPCAM"
+   ]
+  },
+  "EPHB4": {
+   "bolme": "test",
+   "genler": [
+    "EPHB4"
+   ]
+  },
+  "ERBB3": {
+   "bolme": "test",
+   "genler": [
+    "ERBB3"
+   ]
+  },
+  "ERBB4": {
+   "bolme": "train",
+   "genler": [
+    "ERBB4"
+   ]
+  },
+  "ERCC1": {
+   "bolme": "test",
+   "genler": [
+    "ERCC1"
+   ]
+  },
+  "ERCC2": {
+   "bolme": "train",
+   "genler": [
+    "ERCC2"
+   ]
+  },
+  "ERCC5": {
+   "bolme": "train",
+   "genler": [
+    "ERCC5"
+   ]
+  },
+  "EREG": {
+   "bolme": "test",
+   "genler": [
+    "EREG"
+   ]
+  },
+  "ERRFI1": {
+   "bolme": "test",
+   "genler": [
+    "ERRFI1"
+   ]
+  },
+  "ESR1": {
+   "bolme": "train",
+   "genler": [
+    "ESR1"
+   ]
+  },
+  "ETS2": {
+   "bolme": "train",
+   "genler": [
+    "ETS2"
+   ]
+  },
+  "ETV4": {
+   "bolme": "train",
+   "genler": [
+    "ETV4"
+   ]
+  },
+  "FANCC": {
+   "bolme": "train",
+   "genler": [
+    "FANCC"
+   ]
+  },
+  "FCGR2A": {
+   "bolme": "test",
+   "genler": [
+    "FCGR2A"
+   ]
+  },
+  "FCGR2B": {
+   "bolme": "train",
+   "genler": [
+    "FCGR2B"
+   ]
+  },
+  "FCGR3A": {
+   "bolme": "train",
+   "genler": [
+    "FCGR3A"
+   ]
+  },
+  "FGF13": {
+   "bolme": "train",
+   "genler": [
+    "FGF13"
+   ]
+  },
+  "FGF19": {
+   "bolme": "train",
+   "genler": [
+    "FGF19"
+   ]
+  },
+  "FGF2": {
+   "bolme": "val",
+   "genler": [
+    "FGF2"
+   ]
+  },
+  "FGF3": {
+   "bolme": "test",
+   "genler": [
+    "FGF3"
+   ]
+  },
+  "FGFR4": {
+   "bolme": "train",
+   "genler": [
+    "FGFR4"
+   ]
+  },
+  "FLCN": {
+   "bolme": "train",
+   "genler": [
+    "FLCN"
+   ]
+  },
+  "FLT3": {
+   "bolme": "train",
+   "genler": [
+    "FLT3"
+   ]
+  },
+  "FNTB": {
+   "bolme": "train",
+   "genler": [
+    "FNTB"
+   ]
+  },
+  "FOSB": {
+   "bolme": "test",
+   "genler": [
+    "FOSB"
+   ]
+  },
+  "FOXL2": {
+   "bolme": "train",
+   "genler": [
+    "FOXL2"
+   ]
+  },
+  "FOXO1": {
+   "bolme": "test",
+   "genler": [
+    "FOXO1",
+    "PAX3",
+    "PAX7"
+   ]
+  },
+  "FOXP3": {
+   "bolme": "train",
+   "genler": [
+    "FOXP3"
+   ]
+  },
+  "FOXR2": {
+   "bolme": "train",
+   "genler": [
+    "FOXR2"
+   ]
+  },
+  "GADD45A": {
+   "bolme": "test",
+   "genler": [
+    "GADD45A"
+   ]
+  },
+  "GAS6": {
+   "bolme": "test",
+   "genler": [
+    "GAS6"
+   ]
+  },
+  "GATA2": {
+   "bolme": "test",
+   "genler": [
+    "GATA2"
+   ]
+  },
+  "GCC2": {
+   "bolme": "test",
+   "genler": [
+    "GCC2",
+    "GOLGA4",
+    "MIPOL1",
+    "RAF1",
+    "RUFY1"
+   ]
+  },
+  "GNA11": {
+   "bolme": "train",
+   "genler": [
+    "GNA11"
+   ]
+  },
+  "GNAQ": {
+   "bolme": "train",
+   "genler": [
+    "GNAQ"
+   ]
+  },
+  "GSTP1": {
+   "bolme": "val",
+   "genler": [
+    "GSTP1"
+   ]
+  },
+  "H3-3A": {
+   "bolme": "val",
+   "genler": [
+    "H3-3A"
+   ]
+  },
+  "H3-3B": {
+   "bolme": "val",
+   "genler": [
+    "H3-3B"
+   ]
+  },
+  "H3C2": {
+   "bolme": "test",
+   "genler": [
+    "H3C2"
+   ]
+  },
+  "H3C4": {
+   "bolme": "train",
+   "genler": [
+    "H3C4"
+   ]
+  },
+  "HAVCR2": {
+   "bolme": "test",
+   "genler": [
+    "HAVCR2"
+   ]
+  },
+  "HGF": {
+   "bolme": "train",
+   "genler": [
+    "HGF"
+   ]
+  },
+  "HIF1A": {
+   "bolme": "test",
+   "genler": [
+    "HIF1A"
+   ]
+  },
+  "HLA-C": {
+   "bolme": "train",
+   "genler": [
+    "HLA-C"
+   ]
+  },
+  "HLA-DRA": {
+   "bolme": "train",
+   "genler": [
+    "HLA-DRA"
+   ]
+  },
+  "HMOX1": {
+   "bolme": "train",
+   "genler": [
+    "HMOX1"
+   ]
+  },
+  "HOXB13": {
+   "bolme": "test",
+   "genler": [
+    "HOXB13"
+   ]
+  },
+  "HRAS": {
+   "bolme": "val",
+   "genler": [
+    "HRAS"
+   ]
+  },
+  "HSPA5": {
+   "bolme": "test",
+   "genler": [
+    "HSPA5"
+   ]
+  },
+  "HSPB1": {
+   "bolme": "train",
+   "genler": [
+    "HSPB1"
+   ]
+  },
+  "HSPH1": {
+   "bolme": "test",
+   "genler": [
+    "HSPH1"
+   ]
+  },
+  "IDH1": {
+   "bolme": "train",
+   "genler": [
+    "IDH1"
+   ]
+  },
+  "IDH2": {
+   "bolme": "train",
+   "genler": [
+    "IDH2"
+   ]
+  },
+  "IFNGR1": {
+   "bolme": "train",
+   "genler": [
+    "IFNGR1"
+   ]
+  },
+  "IGF1R": {
+   "bolme": "test",
+   "genler": [
+    "IGF1R"
+   ]
+  },
+  "IGF2": {
+   "bolme": "train",
+   "genler": [
+    "IGF2"
+   ]
+  },
+  "IKZF1": {
+   "bolme": "train",
+   "genler": [
+    "IKZF1"
+   ]
+  },
+  "IL6": {
+   "bolme": "train",
+   "genler": [
+    "IL6"
+   ]
+  },
+  "JAK1": {
+   "bolme": "test",
+   "genler": [
+    "JAK1"
+   ]
+  },
+  "JUN": {
+   "bolme": "train",
+   "genler": [
+    "JUN"
+   ]
+  },
+  "KATAEGIS": {
+   "bolme": "train",
+   "genler": [
+    "KATAEGIS"
+   ]
+  },
+  "KDR": {
+   "bolme": "test",
+   "genler": [
+    "KDR"
+   ]
+  },
+  "KEAP1": {
+   "bolme": "test",
+   "genler": [
+    "KEAP1"
+   ]
+  },
+  "KIF23": {
+   "bolme": "test",
+   "genler": [
+    "KIF23"
+   ]
+  },
+  "KIT": {
+   "bolme": "train",
+   "genler": [
+    "KIT"
+   ]
+  },
+  "KLF5": {
+   "bolme": "test",
+   "genler": [
+    "KLF5"
+   ]
+  },
+  "KLLN": {
+   "bolme": "val",
+   "genler": [
+    "KLLN"
+   ]
+  },
+  "KMT2C": {
+   "bolme": "train",
+   "genler": [
+    "KMT2C"
+   ]
+  },
+  "KMT2D": {
+   "bolme": "train",
+   "genler": [
+    "KMT2D"
+   ]
+  },
+  "KRAS": {
+   "bolme": "val",
+   "genler": [
+    "KRAS"
+   ]
+  },
+  "KRT18": {
+   "bolme": "train",
+   "genler": [
+    "KRT18"
+   ]
+  },
+  "LEPR": {
+   "bolme": "val",
+   "genler": [
+    "LEPR"
+   ]
+  },
+  "LRP1B": {
+   "bolme": "train",
+   "genler": [
+    "LRP1B"
+   ]
+  },
+  "LYN": {
+   "bolme": "train",
+   "genler": [
+    "LYN"
+   ]
+  },
+  "MAGEH1": {
+   "bolme": "train",
+   "genler": [
+    "MAGEH1"
+   ]
+  },
+  "MAP2K2": {
+   "bolme": "train",
+   "genler": [
+    "MAP2K2"
+   ]
+  },
+  "MAP2K7": {
+   "bolme": "test",
+   "genler": [
+    "MAP2K7"
+   ]
+  },
+  "MAPK1": {
+   "bolme": "train",
+   "genler": [
+    "MAPK1"
+   ]
+  },
+  "MDM2": {
+   "bolme": "test",
+   "genler": [
+    "MDM2"
+   ]
+  },
+  "MECOM": {
+   "bolme": "train",
+   "genler": [
+    "MECOM"
+   ]
+  },
+  "MEN1": {
+   "bolme": "train",
+   "genler": [
+    "MEN1"
+   ]
+  },
+  "MERTK": {
+   "bolme": "train",
+   "genler": [
+    "MERTK"
+   ]
+  },
+  "METHYLATION SIGNATURE": {
+   "bolme": "train",
+   "genler": [
+    "METHYLATION SIGNATURE"
+   ]
+  },
+  "MGMT": {
+   "bolme": "train",
+   "genler": [
+    "MGMT"
+   ]
+  },
+  "MIR218-1": {
+   "bolme": "train",
+   "genler": [
+    "MIR218-1"
+   ]
+  },
+  "MKI67": {
+   "bolme": "train",
+   "genler": [
+    "MKI67"
+   ]
+  },
+  "MLH1": {
+   "bolme": "train",
+   "genler": [
+    "MLH1"
+   ]
+  },
+  "MMP1": {
+   "bolme": "train",
+   "genler": [
+    "MMP1"
+   ]
+  },
+  "MMP2": {
+   "bolme": "train",
+   "genler": [
+    "MMP2"
+   ]
+  },
+  "MMP9": {
+   "bolme": "train",
+   "genler": [
+    "MMP9"
+   ]
+  },
+  "MRE11": {
+   "bolme": "train",
+   "genler": [
+    "MRE11"
+   ]
+  },
+  "MRTFA": {
+   "bolme": "val",
+   "genler": [
+    "MRTFA",
+    "RBM15"
+   ]
+  },
+  "MS4A1": {
+   "bolme": "train",
+   "genler": [
+    "MS4A1"
+   ]
+  },
+  "MSH2": {
+   "bolme": "train",
+   "genler": [
+    "MSH2"
+   ]
+  },
+  "MSH6": {
+   "bolme": "test",
+   "genler": [
+    "MSH6"
+   ]
+  },
+  "MSI": {
+   "bolme": "train",
+   "genler": [
+    "MSI"
+   ]
+  },
+  "MTAP": {
+   "bolme": "test",
+   "genler": [
+    "MTAP"
+   ]
+  },
+  "MTOR": {
+   "bolme": "test",
+   "genler": [
+    "MTOR"
+   ]
+  },
+  "MYBL1": {
+   "bolme": "val",
+   "genler": [
+    "MYBL1"
+   ]
+  },
+  "MYC": {
+   "bolme": "train",
+   "genler": [
+    "MYC"
+   ]
+  },
+  "MYCL": {
+   "bolme": "train",
+   "genler": [
+    "MYCL"
+   ]
+  },
+  "MYCN": {
+   "bolme": "test",
+   "genler": [
+    "MYCN"
+   ]
+  },
+  "MYD88": {
+   "bolme": "val",
+   "genler": [
+    "MYD88"
+   ]
+  },
+  "MYOD1": {
+   "bolme": "train",
+   "genler": [
+    "MYOD1"
+   ]
+  },
+  "NAPRT": {
+   "bolme": "test",
+   "genler": [
+    "NAPRT"
+   ]
+  },
+  "NCOA3": {
+   "bolme": "train",
+   "genler": [
+    "NCOA3"
+   ]
+  },
+  "NEDD9": {
+   "bolme": "train",
+   "genler": [
+    "NEDD9"
+   ]
+  },
+  "NF1": {
+   "bolme": "train",
+   "genler": [
+    "NF1"
+   ]
+  },
+  "NF2": {
+   "bolme": "train",
+   "genler": [
+    "NF2"
+   ]
+  },
+  "NFE2L2": {
+   "bolme": "train",
+   "genler": [
+    "NFE2L2"
+   ]
+  },
+  "NFKBIA": {
+   "bolme": "test",
+   "genler": [
+    "NFKBIA"
+   ]
+  },
+  "NQO1": {
+   "bolme": "test",
+   "genler": [
+    "NQO1"
+   ]
+  },
+  "NRAS": {
+   "bolme": "train",
+   "genler": [
+    "NRAS"
+   ]
+  },
+  "NSD1": {
+   "bolme": "train",
+   "genler": [
+    "NSD1",
+    "NUP98"
+   ]
+  },
+  "NT5C2": {
+   "bolme": "val",
+   "genler": [
+    "NT5C2"
+   ]
+  },
+  "NT5E": {
+   "bolme": "train",
+   "genler": [
+    "NT5E"
+   ]
+  },
+  "PALB2": {
+   "bolme": "train",
+   "genler": [
+    "PALB2"
+   ]
+  },
+  "PARP1": {
+   "bolme": "train",
+   "genler": [
+    "PARP1"
+   ]
+  },
+  "PAX8": {
+   "bolme": "test",
+   "genler": [
+    "PAX8",
+    "PPARG"
+   ]
+  },
+  "PBK": {
+   "bolme": "train",
+   "genler": [
+    "PBK"
+   ]
+  },
+  "PBRM1": {
+   "bolme": "val",
+   "genler": [
+    "PBRM1"
+   ]
+  },
+  "PBX1": {
+   "bolme": "train",
+   "genler": [
+    "PBX1",
+    "TCF3"
+   ]
+  },
+  "PDCD4": {
+   "bolme": "train",
+   "genler": [
+    "PDCD4"
+   ]
+  },
+  "PGR": {
+   "bolme": "train",
+   "genler": [
+    "PGR"
+   ]
+  },
+  "PIK3CA": {
+   "bolme": "val",
+   "genler": [
+    "PIK3CA"
+   ]
+  },
+  "PIK3R1": {
+   "bolme": "val",
+   "genler": [
+    "PIK3R1"
+   ]
+  },
+  "PIK3R2": {
+   "bolme": "val",
+   "genler": [
+    "PIK3R2"
+   ]
+  },
+  "PIM1": {
+   "bolme": "val",
+   "genler": [
+    "PIM1"
+   ]
+  },
+  "PML": {
+   "bolme": "test",
+   "genler": [
+    "PML",
+    "RARA"
+   ]
+  },
+  "PMS2": {
+   "bolme": "test",
+   "genler": [
+    "PMS2"
+   ]
+  },
+  "POLD1": {
+   "bolme": "train",
+   "genler": [
+    "POLD1"
+   ]
+  },
+  "POLE": {
+   "bolme": "train",
+   "genler": [
+    "POLE"
+   ]
+  },
+  "POT1": {
+   "bolme": "val",
+   "genler": [
+    "POT1"
+   ]
+  },
+  "POU5F1": {
+   "bolme": "val",
+   "genler": [
+    "POU5F1"
+   ]
+  },
+  "PPP1R15A": {
+   "bolme": "train",
+   "genler": [
+    "PPP1R15A"
+   ]
+  },
+  "PPP2R1A": {
+   "bolme": "train",
+   "genler": [
+    "PPP2R1A"
+   ]
+  },
+  "PRDM1": {
+   "bolme": "test",
+   "genler": [
+    "PRDM1"
+   ]
+  },
+  "PRKAA2": {
+   "bolme": "val",
+   "genler": [
+    "PRKAA2"
+   ]
+  },
+  "PRKCB": {
+   "bolme": "train",
+   "genler": [
+    "PRKCB"
+   ]
+  },
+  "PRKDC": {
+   "bolme": "train",
+   "genler": [
+    "PRKDC"
+   ]
+  },
+  "PROM1": {
+   "bolme": "test",
+   "genler": [
+    "PROM1"
+   ]
+  },
+  "PRPS1": {
+   "bolme": "train",
+   "genler": [
+    "PRPS1"
+   ]
+  },
+  "PSMB8": {
+   "bolme": "train",
+   "genler": [
+    "PSMB8"
+   ]
+  },
+  "PTCH1": {
+   "bolme": "test",
+   "genler": [
+    "PTCH1"
+   ]
+  },
+  "PTEN": {
+   "bolme": "train",
+   "genler": [
+    "PTEN"
+   ]
+  },
+  "PTP4A3": {
+   "bolme": "train",
+   "genler": [
+    "PTP4A3"
+   ]
+  },
+  "PTPN11": {
+   "bolme": "val",
+   "genler": [
+    "PTPN11"
+   ]
+  },
+  "PTPRB": {
+   "bolme": "train",
+   "genler": [
+    "PTPRB"
+   ]
+  },
+  "PTPRD": {
+   "bolme": "train",
+   "genler": [
+    "PTPRD"
+   ]
+  },
+  "PTPRT": {
+   "bolme": "train",
+   "genler": [
+    "PTPRT"
+   ]
+  },
+  "PTTG1": {
+   "bolme": "test",
+   "genler": [
+    "PTTG1"
+   ]
+  },
+  "RAD23B": {
+   "bolme": "train",
+   "genler": [
+    "RAD23B"
+   ]
+  },
+  "RAD50": {
+   "bolme": "test",
+   "genler": [
+    "RAD50"
+   ]
+  },
+  "RASA1": {
+   "bolme": "train",
+   "genler": [
+    "RASA1"
+   ]
+  },
+  "RB1": {
+   "bolme": "val",
+   "genler": [
+    "RB1"
+   ]
+  },
+  "REL": {
+   "bolme": "test",
+   "genler": [
+    "REL"
+   ]
+  },
+  "RHOA": {
+   "bolme": "test",
+   "genler": [
+    "RHOA"
+   ]
+  },
+  "RICTOR": {
+   "bolme": "test",
+   "genler": [
+    "RICTOR"
+   ]
+  },
+  "RIT1": {
+   "bolme": "train",
+   "genler": [
+    "RIT1"
+   ]
+  },
+  "ROBO4": {
+   "bolme": "train",
+   "genler": [
+    "ROBO4"
+   ]
+  },
+  "RPS6": {
+   "bolme": "train",
+   "genler": [
+    "RPS6"
+   ]
+  },
+  "RRM1": {
+   "bolme": "val",
+   "genler": [
+    "RRM1"
+   ]
+  },
+  "RRM2": {
+   "bolme": "train",
+   "genler": [
+    "RRM2"
+   ]
+  },
+  "RSF1": {
+   "bolme": "train",
+   "genler": [
+    "RSF1"
+   ]
+  },
+  "SETBP1": {
+   "bolme": "test",
+   "genler": [
+    "SETBP1"
+   ]
+  },
+  "SF3B1": {
+   "bolme": "train",
+   "genler": [
+    "SF3B1"
+   ]
+  },
+  "SGK1": {
+   "bolme": "train",
+   "genler": [
+    "SGK1"
+   ]
+  },
+  "SH2B3": {
+   "bolme": "train",
+   "genler": [
+    "SH2B3"
+   ]
+  },
+  "SIRT1": {
+   "bolme": "val",
+   "genler": [
+    "SIRT1"
+   ]
+  },
+  "SLC29A1": {
+   "bolme": "test",
+   "genler": [
+    "SLC29A1"
+   ]
+  },
+  "SLCO1B1": {
+   "bolme": "val",
+   "genler": [
+    "SLCO1B1"
+   ]
+  },
+  "SLFN11": {
+   "bolme": "train",
+   "genler": [
+    "SLFN11"
+   ]
+  },
+  "SMAD2": {
+   "bolme": "train",
+   "genler": [
+    "SMAD2"
+   ]
+  },
+  "SMARCA2": {
+   "bolme": "val",
+   "genler": [
+    "SMARCA2"
+   ]
+  },
+  "SMARCA4": {
+   "bolme": "test",
+   "genler": [
+    "SMARCA4"
+   ]
+  },
+  "SMARCB1": {
+   "bolme": "train",
+   "genler": [
+    "SMARCB1"
+   ]
+  },
+  "SOX10": {
+   "bolme": "test",
+   "genler": [
+    "SOX10"
+   ]
+  },
+  "SPHK1": {
+   "bolme": "train",
+   "genler": [
+    "SPHK1"
+   ]
+  },
+  "SPOP": {
+   "bolme": "train",
+   "genler": [
+    "SPOP"
+   ]
+  },
+  "SS18": {
+   "bolme": "test",
+   "genler": [
+    "SS18",
+    "SSX1",
+    "SSX2"
+   ]
+  },
+  "SSTR5": {
+   "bolme": "test",
+   "genler": [
+    "SSTR5"
+   ]
+  },
+  "STAG2": {
+   "bolme": "test",
+   "genler": [
+    "STAG2"
+   ]
+  },
+  "STAG3": {
+   "bolme": "test",
+   "genler": [
+    "STAG3"
+   ]
+  },
+  "STAT3": {
+   "bolme": "train",
+   "genler": [
+    "STAT3"
+   ]
+  },
+  "STK11": {
+   "bolme": "train",
+   "genler": [
+    "STK11"
+   ]
+  },
+  "STMN1": {
+   "bolme": "test",
+   "genler": [
+    "STMN1"
+   ]
+  },
+  "SYK": {
+   "bolme": "train",
+   "genler": [
+    "SYK"
+   ]
+  },
+  "TBK1": {
+   "bolme": "test",
+   "genler": [
+    "TBK1"
+   ]
+  },
+  "TERT": {
+   "bolme": "val",
+   "genler": [
+    "TERT"
+   ]
+  },
+  "TET2": {
+   "bolme": "train",
+   "genler": [
+    "TET2"
+   ]
+  },
+  "TFF3": {
+   "bolme": "train",
+   "genler": [
+    "TFF3"
+   ]
+  },
+  "TGFA": {
+   "bolme": "train",
+   "genler": [
+    "TGFA"
+   ]
+  },
+  "THBS2": {
+   "bolme": "test",
+   "genler": [
+    "THBS2"
+   ]
+  },
+  "TIMP1": {
+   "bolme": "train",
+   "genler": [
+    "TIMP1"
+   ]
+  },
+  "TLK2": {
+   "bolme": "val",
+   "genler": [
+    "TLK2"
+   ]
+  },
+  "TMB": {
+   "bolme": "test",
+   "genler": [
+    "TMB"
+   ]
+  },
+  "TOP1": {
+   "bolme": "train",
+   "genler": [
+    "TOP1"
+   ]
+  },
+  "TOP2A": {
+   "bolme": "train",
+   "genler": [
+    "TOP2A"
+   ]
+  },
+  "TP53": {
+   "bolme": "train",
+   "genler": [
+    "TP53"
+   ]
+  },
+  "TSC1": {
+   "bolme": "train",
+   "genler": [
+    "TSC1"
+   ]
+  },
+  "TSC2": {
+   "bolme": "train",
+   "genler": [
+    "TSC2"
+   ]
+  },
+  "TTF1": {
+   "bolme": "test",
+   "genler": [
+    "TTF1"
+   ]
+  },
+  "TUBB3": {
+   "bolme": "test",
+   "genler": [
+    "TUBB3"
+   ]
+  },
+  "TYMS": {
+   "bolme": "test",
+   "genler": [
+    "TYMS"
+   ]
+  },
+  "UGT1A": {
+   "bolme": "train",
+   "genler": [
+    "UGT1A"
+   ]
+  },
+  "UGT1A1": {
+   "bolme": "train",
+   "genler": [
+    "UGT1A1"
+   ]
+  },
+  "VEGFA": {
+   "bolme": "train",
+   "genler": [
+    "VEGFA"
+   ]
+  },
+  "VHL": {
+   "bolme": "train",
+   "genler": [
+    "VHL"
+   ]
+  },
+  "VPS37A": {
+   "bolme": "val",
+   "genler": [
+    "VPS37A"
+   ]
+  },
+  "WEE1": {
+   "bolme": "test",
+   "genler": [
+    "WEE1"
+   ]
+  },
+  "XRCC1": {
+   "bolme": "train",
+   "genler": [
+    "XRCC1"
+   ]
+  },
+  "ZEB1": {
+   "bolme": "test",
+   "genler": [
+    "ZEB1"
+   ]
+  }
+ }
+}

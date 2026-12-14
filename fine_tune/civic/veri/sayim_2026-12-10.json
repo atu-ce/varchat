@@ -1,0 +1,52 @@
+{
+ "surum": "2026-12-10",
+ "kayit_akisi": {
+  "toplam": 5042,
+  "elendi: test geni": 368,
+  "elendi: işaretli": 180,
+  "elendi: çok varyantlı profil": 553,
+  "elendi: PubMed değil": 23,
+  "elendi: makalenin özeti yok": 124,
+  "kullanılabilir": 3794
+ },
+ "kullanilabilir": {
+  "kayit": 3794,
+  "varyant": 1564,
+  "gen": 464,
+  "makale": 1815
+ },
+ "ozellik_turu": {
+  "Gene": 3181,
+  "Fusion": 563,
+  "Factor": 50
+ },
+ "koken": {
+  "Somatic": 2705,
+  "Mixed": 4,
+  "Rare Germline": 663,
+  "N/A": 328,
+  "Unknown": 43,
+  "Common Germline": 51
+ },
+ "kanit_turu": {
+  "Diagnostic": 378,
+  "Predictive": 1955,
+  "Prognostic": 488,
+  "Predisposing": 645,
+  "Oncogenic": 156,
+  "Functional": 172
+ },
+ "bizim_105_gendeki_kayit": 1985,
+ "varyant_basina_makale_(5=5+)": {
+  "1": 1065,
+  "2": 197,
+  "3": 107,
+  "4": 55,
+  "5": 140
+ },
+ "cumle_kelime": {
+  "medyan": 71.0,
+  "en_cok": 486
+ },
+ "geri_cekilmis_makaleli_kayit": 0
+}

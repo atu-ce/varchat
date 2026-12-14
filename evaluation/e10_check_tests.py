@@ -317,6 +317,48 @@ if os.path.exists(e13.CIKTI2):
             (len(_g), [round(e13.atif_duyarliligi_degeri([_olcu[m][g] for g in _g])[0], 3) for m in e13.HUCRE.values()]),
             (44, [0.42, 0.579, 0.366, 0.705]))
 
+# ---------------------------------------------------------------- CIViC verisi (hazır veri seti ayağı), fine_tune/civic/c02
+# Küratör cümleleri değişmez; yalnız cümle sonlarına atıf eklenir. İngilizce cümle bölücü kısaltmalarda bölmemeli.
+print("CIViC VERİSİ — c02")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fine_tune", "civic"))
+import json as _json
+import hashlib as _hashlib
+import c02_ornek_kur as c02
+
+kontrol("İngilizce bölücü: 'e.g.', 'et al.', 'U.S.', 'vs.', ondalık sayı bölünmez; rakamla başlayan cümle ayrılır",
+        c02.cumlelere_bol("Smith et al. Reported a U.S. cohort (e.g. C618S). Rate was 8.1% vs. 2.0% here. 73 % of cases responded."),
+        ["Smith et al. Reported a U.S. cohort (e.g. C618S).", "Rate was 8.1% vs. 2.0% here.", "73 % of cases responded."])
+kontrol("atıf sondaki noktadan önce; noktasız cümlede en sona; CIViC'teki çift noktada ikisinin de önüne",
+        (c02.atifla("It was higher.", 3), c02.atifla("See (C618S)", 2), c02.atifla("with sensitivity..", 1), c02.atifla("shortly after. .", 4)),
+        ("It was higher [3].", "See (C618S) [2]", "with sensitivity [1]..", "shortly after [4]. ."))
+if os.path.exists(c02.CIKTI_EGITIM) and os.path.exists(c02.CIKTI_TEST):
+    _eg = [_json.loads(l) for l in open(c02.CIKTI_EGITIM, encoding="utf-8") if l.strip()]
+    _te = [_json.loads(l) for l in open(c02.CIKTI_TEST, encoding="utf-8") if l.strip()]
+    kontrol("örnek sayıları: eğitim 1427, doğrulama 180, CIViC testi 182",
+            (sum(r["bolme"] == "train" for r in _eg), sum(r["bolme"] == "val" for r in _eg), len(_te)), (1427, 180, 182))
+    _test_genleri = c02.c01.test_genleri()
+    kontrol("CIViC testinde bizim 105 eğitim genimiz ve 37 test genimiz yok (füzyon ortakları dahil)",
+            sorted({g for r in _te for g in r["genler"]} & (c02.c01.egitim_genleri() | _test_genleri)), [])
+    kontrol("eğitim/doğrulamada test genimiz yok (füzyon ortakları dahil)", sorted({g for r in _eg for g in r["genler"]} & _test_genleri), [])
+    kontrol("CIViC testi ile eğitim/doğrulama ortak gen ve gen grubu paylaşmaz",
+            (sorted({g for r in _te for g in r["genler"]} & {g for r in _eg for g in r["genler"]}),
+             sorted({r["gen_grubu"] for r in _te} & {r["gen_grubu"] for r in _eg})), ([], []))
+    kontrol("eğitim mesajlarında Türkçe talimatı YOK, test mesajlarında tam bir kez var",
+            (sum(c02.TURKCE_TALIMATI in r["messages"][0]["content"] for r in _eg), sum(r["system"].count(c02.TURKCE_TALIMATI) == 1 for r in _te)),
+            (0, len(_te)))
+    kontrol("eğitim mesajı = canlı sistem mesajı eksi Türkçe talimatı (ilk örnek, m01.sistem_metni ile yeniden kurulur)",
+            _eg[0]["messages"][0]["content"],
+            app.sistem_metni(_eg[0]["varyant"], [{"baslik": b, "ozet": o} for b, o in __import__("re").findall(
+                r"^\[\d+\] Başlık: (.*?)\n    Özet: (.*?)(?=\n\n\[\d+\] Başlık: |\Z)", _eg[0]["messages"][0]["content"], __import__("re").M | __import__("re").S)])
+            .replace(c02.TURKCE_TALIMATI, ""))
+    _atifsiz = [r["varyant"] for r in _eg if any(not __import__("re").search(r"\[\d\][\s.!?]*$", c)
+                                                 for p in r["messages"][2]["content"].split("\n\n") for c in c02.cumlelere_bol(p))]
+    kontrol("eğitim cevaplarında her cümle atıfla biter", _atifsiz[:3], [])
+    _iz = _hashlib.sha256(open(c02.CIKTI_EGITIM, "rb").read().replace(b"\r\n", b"\n")).hexdigest()
+    _f04 = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fine_tune", "f04_colab_train_civic.ipynb")
+    kontrol("eğitim verisinin parmak izi f04 defterindeki VERI_SHA256 ile aynı (veri yeniden üretildiyse defter de güncellenmeli)",
+            _iz in open(_f04, encoding="utf-8").read() if os.path.exists(_f04) else "f04 yok", True)
+
 print()
 if basarisiz:
     print(f"{len(basarisiz)} test KALDI.")
